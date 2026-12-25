@@ -109,6 +109,7 @@ there are no audio files. See `#/privacy` for the full policy.
 - Handing over: the flows are in data/; check them with tools/validate.mjs
 - Licences: LICENSE for the code, LICENSE-ARTWORK for the text, and fonts/OFL-GeistPixel.txt and fonts/OFL-LibreFranklin.txt for the fonts
 - Contact: https://sinaida.eu/collaborate
+- Instagram: [@theswansarenotwhattheyseem](https://www.instagram.com/theswansarenotwhattheyseem/)
 
 ## How this was made
 
